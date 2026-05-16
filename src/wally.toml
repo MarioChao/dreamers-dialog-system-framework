@@ -1,0 +1,15 @@
+[package]
+name = "mariochao/dreamers-dialog-system-framework"
+description = "Easily create dialog sequences using dreamer's dialog system."
+
+version = "0.0.0"
+license = "MIT"
+authors = ["Mario Chao"]
+realm = "shared"
+registry = "https://github.com/UpliftGames/wally-index"
+repository = "https://github.com/MarioChao/dreamers-dialog-system-framework"
+
+[dependencies]
+ContainerEvent = "mariochao/container-event@0.0.1"
+ContainerMechanic = "mariochao/container-mechanic@0.0.0"
+DialogSystem = "mariochao/dreamers-dialog-system@0.0.16"

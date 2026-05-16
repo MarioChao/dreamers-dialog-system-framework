@@ -1,0 +1,36 @@
+{
+    "className": "Part",
+    "properties": {
+        "Position": [-11, 0, 0]
+    },
+    "children": [
+        {
+            "name": "DialogSourceConfig",
+            "className": "Configuration",
+            "properties": {
+                "Tags": ["DialogSourceConfig"],
+                "Attributes": {
+                    "NodesModule": {"String": "Template"},
+                    "StartNodeId": {"String": "start"}
+                }
+            }
+        },
+        {
+            "name": "ContainerEventConfig",
+            "className": "Configuration",
+            "properties": {
+                "Tags": ["ContainerEventConfig"],
+                "Attributes": {
+                    "Part_ByTouch": {"Bool": false},
+                    "Player_ByClick": {"Bool": false},
+                    "Player_ByProximityPrompt": {"Bool": true},
+                    "Player_ByTouch": {"Bool": false},
+                    "Tool_ByTouch": {"Bool": false}
+                }
+            }
+        },
+        {
+            "className": "ProximityPrompt"
+        }
+    ]
+}

@@ -1,0 +1,50 @@
+{
+  "name": "dreamers-dialog-system-framework",
+  "tree": {
+    "$className": "DataModel",
+
+    "ServerStorage": {
+      "DialogSystemFramework": {
+        "$className": "Folder",
+        "$properties": {
+            "Attributes": {
+              "ModelURL": {"String": "https://create.roblox.com/store/asset/102733370556419"}
+            }
+        },
+
+        "ReplicatedStorage": {
+          "$className": "Configuration",
+          "Modules": {
+            "$path": "src/Packages",
+            "$ignoreUnknownInstances": true
+          },
+    
+          "SoundEffects": {
+            "$path": "src/ReplicatedStorage/SoundEffects",
+            "$ignoreUnknownInstances": true
+          }
+        },
+    
+        "ServerScriptService": {
+          "$className": "Configuration",
+          "DialogStorage": {
+            "$path": "src/ServerScriptService/DialogStorage",
+            "$ignoreUnknownInstances": true
+          },
+          "Scripts": {
+            "$path": "src/ServerScriptService/Scripts",
+            "$ignoreUnknownInstances": true
+          }
+        },
+    
+        "Workspace": {
+          "$className": "Configuration",
+          "_Instances": {
+            "$path": "src/Workspace/_Instances",
+            "$ignoreUnknownInstances": true
+          }
+        }
+      }
+    }
+  }
+}

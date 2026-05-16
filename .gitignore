@@ -1,0 +1,12 @@
+# Project place file
+/dreamers-dialog-system-framework.rbxlx
+
+# Roblox Studio lock files
+/*.rbxlx.lock
+/*.rbxl.lock
+
+.DS_Store
+sourcemap.json
+
+# Wally package files
+Packages

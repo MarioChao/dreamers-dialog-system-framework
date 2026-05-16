@@ -1,0 +1,10 @@
+{
+    "properties": {
+        "RunContext": "Server"
+    },
+    "attributes": {
+        "InitDialogEnabled": false,
+        "InitNodesModule": "Template",
+        "InitNodeId": "start"
+    }
+}

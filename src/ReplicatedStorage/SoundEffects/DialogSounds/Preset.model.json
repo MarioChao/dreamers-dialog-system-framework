@@ -1,0 +1,50 @@
+{
+    "className": "Folder",
+    "children": [
+        {
+            "className": "Sound",
+            "name": "ClickFast1",
+            "properties": {
+                "SoundId": "rbxassetid://12221976",
+                "PlaybackSpeed": 1.26,
+                "Volume": 0.7
+            }
+        },
+        {
+            "className": "Sound",
+            "name": "ClickFast2",
+            "properties": {
+                "SoundId": "rbxassetid://12221976",
+                "PlaybackSpeed": 1.42,
+                "Volume": 0.7
+            }
+        },
+        {
+            "className": "Sound",
+            "name": "ClickFast3",
+            "properties": {
+                "SoundId": "rbxassetid://12221976",
+                "PlaybackSpeed": 1.59,
+                "Volume": 0.7
+            }
+        },
+        {
+            "className": "Sound",
+            "name": "OmoriText1",
+            "properties": {
+                "SoundId": "rbxassetid://6564956178",
+                "PlaybackSpeed": 0.94,
+                "Volume": 0.7
+            }
+        },
+        {
+            "className": "Sound",
+            "name": "OmoriText2",
+            "properties": {
+                "SoundId": "rbxassetid://6564956178",
+                "PlaybackSpeed": 1.06,
+                "Volume": 0.7
+            }
+        }
+    ]
+}

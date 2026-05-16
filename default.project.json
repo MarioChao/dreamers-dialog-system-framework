@@ -1,0 +1,36 @@
+{
+  "name": "dreamers-dialog-system-framework",
+  "tree": {
+    "$className": "DataModel",
+
+    "ReplicatedStorage": {
+      "Modules": {
+        "$path": "src/Packages",
+        "$ignoreUnknownInstances": true
+      },
+
+      "SoundEffects": {
+        "$path": "src/ReplicatedStorage/SoundEffects",
+        "$ignoreUnknownInstances": true
+      }
+    },
+
+    "ServerScriptService": {
+      "DialogStorage": {
+        "$path": "src/ServerScriptService/DialogStorage",
+        "$ignoreUnknownInstances": true
+      },
+      "Scripts": {
+        "$path": "src/ServerScriptService/Scripts",
+        "$ignoreUnknownInstances": true
+      }
+    },
+
+    "Workspace": {
+      "_Instances": {
+        "$path": "src/Workspace/_Instances",
+        "$ignoreUnknownInstances": true
+      }
+    }
+  }
+}
