@@ -1,6 +1,6 @@
 # dreamers-dialog-system-framework
 
-Easily create dialog sequences using dreamer's dialog system.
+Easily create dialog sequences using [Dreamer's Dialog System](https://github.com/MarioChao/dreamers-dialog-system).
 
 ## Terminology
 
@@ -26,8 +26,15 @@ for showing dialog nodes to players upon joining.
 
 ### Activated dialogue
 
-The `TemplateDialogSource` part (under `Workspace` > `_Instances`) contain child configs for setting up activated dialogs.
+The `TemplateDialogSource` part (under `Workspace` > `_Instances`) contains child configs for setting up activated dialogs.
 - The `ProximityPrompt` and `ContainerEventConfig` determine how the dialog is activated (see [ContainerEvent](https://github.com/MarioChao/container-event)).
 - The `DialogSourceConfig` contains attributes indicating which dialog nodes will be shown.
     - `NodesModule`: name of the dialog nodes module under `DialogStorage`.
     - `StartNodeId`: id of the starting node in the module.
+
+## Credits
+
+Dependencies:
+- [ContainerEvent](https://github.com/MarioChao/container-event) to easily detect common interactions.
+- [ContainerMechanic](https://github.com/MarioChao/container-mechanic) to simplify `CollectionService` tags.
+- [DialogSystem](https://github.com/MarioChao/dreamers-dialog-system) (aka Dreamer's Dialog System).

@@ -1,6 +1,6 @@
 [package]
 name = "mariochao/dreamers-dialog-system-framework"
-description = "Easily create dialog sequences using dreamer's dialog system."
+description = "Easily create dialog sequences using Dreamer's Dialog System."
 
 version = "0.0.0"
 license = "MIT"
